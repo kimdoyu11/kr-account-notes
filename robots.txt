@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kimdoyu11.github.io/kr-account-notes/sitemap.xml
